@@ -56,7 +56,7 @@ Verilerinizi satmıyoruz ve reklam amacıyla kimseyle paylaşmıyoruz. Uygulaman
  
 Bu hizmet sağlayıcıların sunucuları Türkiye dışında olduğundan verileriniz yurt dışına aktarılır. Aktarım KVKK madde 9'daki usullere uygun olarak yapılır.
  
-**Sınıftaki öğretmeniniz** şunları görebilir: adınız ve kullanıcı adınız; seçtiğiniz sınav, seviye ve sınav tarihi; sınıfa katıldıktan sonra çözdüğünüz alıştırmaların ilk deneme sonuçları ve cevaplarınız (yazdığınız metinler ve öz değerlendirmeniz dahil); tamamladığınız görevler; son 30 gündeki cihaz değişikliği sayısı. Öğretmen e-posta adresinizi, şifrenizi, cihaz bilgilerinizi, sonraki denemelerinizi ve sınıfa katılmadan önceki çalışmalarınızı göremez. Sınıftan ayrıldığınızda öğretmenin bu verilere erişimi sona erer.
+**Sınıftaki öğretmeniniz** şunları görebilir: adınız ve kullanıcı adınız; seçtiğiniz sınav, seviye ve sınav tarihi; sınıfa katıldıktan sonra çözdüğünüz alıştırmaların ilk deneme sonuçları ve cevaplarınız (yazdığınız metinler ve öz değerlendirmeniz dahil); tamamladığınız görevler; son 30 gündeki cihaz değişikliği sayısı. Öğretmen e-posta adresinizi, şifrenizi, cihaz bilgilerinizi, sonraki denemelerinizi ve sınıfa katılmadan önceki çalışmalarınızın puan ve cevaplarını göremez (yalnızca kendisine ödev olarak verilen bir alıştırmayı sınıfa katılmadan önce çözüp çözmediğinizi görür). Sınıftan ayrıldığınızda öğretmenin bu verilere erişimi sona erer.
  
 Yasal zorunluluk hâlinde veriler yetkili kamu kurum ve kuruluşlarıyla paylaşılabilir.
  
