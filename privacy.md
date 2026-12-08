@@ -56,7 +56,7 @@ We do not sell your data or share it for advertising. It is shared only as far a
  
 Because these providers' servers are outside Türkiye, your data is transferred abroad. Transfers are carried out in line with the procedures in KVKK Article 9.
  
-**Your teacher in a class** can see: your name and username; your selected exam, level and exam date; first-attempt results and answers for exercises you solve after joining the class (including the texts you write and your self-assessment); tasks you completed; and the number of device changes in the last 30 days. Teachers cannot see your email address, password, device details, later attempts, or work you did before joining the class. When you leave the class, the teacher's access to this data ends.
+**Your teacher in a class** can see: your name and username; your selected exam, level and exam date; first-attempt results and answers for exercises you solve after joining the class (including the texts you write and your self-assessment); tasks you completed; and the number of device changes in the last 30 days. Teachers cannot see your email address, password, device details, later attempts, or the scores and answers of work you did before joining the class (they only see whether you had already solved an assigned exercise before joining). When you leave the class, the teacher's access to this data ends.
  
 Data may be shared with competent public authorities where required by law.
  
