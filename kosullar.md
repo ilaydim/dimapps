@@ -1,6 +1,6 @@
 # Kullanım Koşulları
 
-Son güncelleme: 8 Aralık 2026
+Son güncelleme: 10 Aralık 2026
 
 Bu koşullar, İlayda Dim ("biz") tarafından sunulan Almanca sınav hazırlık uygulamasının ("Uygulama") kullanımını düzenler. Hesap oluşturarak bu koşulları kabul etmiş olursunuz.
 
@@ -21,7 +21,11 @@ Uygulama; Goethe, telc ve ÖSD sınavlarının A1–A2 seviyelerine hazırlık i
 
 - Yazdığınız metinler ve öğretmenlerin oluşturduğu içerikler size aittir. Bu içerikleri Uygulamada saklamamız, size ve sınıfınızdaki ilgili kişilere göstermemiz için gereken sınırlı izni bize vermiş olursunuz.
 - Öğretmenler oluşturdukları içeriğin doğruluğundan ve başkalarının haklarını ihlal etmemesinden sorumludur.
-- Hukuka aykırı, hakaret içeren, başkalarının haklarını ihlal eden veya zararlı içerik paylaşamazsınız. Bu tür içerikleri kaldırabiliriz.
+- Hukuka aykırı, hakaret içeren, başkalarının haklarını ihlal eden veya zararlı içerik paylaşamazsınız.
+- **Uygunsuz içeriğe ve kötüye kullanıma sıfır tolerans gösteririz.** Müstehcen, şiddet içeren, nefret söylemi, taciz, hakaret, yanıltıcı bilgi veya spam içeren içeriklere ve bu tür davranışlara Uygulamada yer yoktur.
+- Öğrenciler öğretmenlerin oluşturduğu içerikleri, içerik ekranındaki bayrak simgesiyle bize bildirebilir ve bir öğretmeni Sınıfım ekranından engelleyebilir. Engellenen öğretmenin içerikleri ve ödevleri öğrenciye gösterilmez; engel Ayarlar'dan kaldırılabilir. Öğretmenler bir öğrenciyi sınıftan çıkarabilir.
+- **Bildirimleri en geç 24 saat içinde inceleriz.** Bu koşullara aykırı bulduğumuz içeriği kaldırırız.
+- **Bu kuralları çiğneyen kullanıcıların hesaplarını kaldırırız.**
 
 ## 4. Yasak kullanımlar
 
@@ -41,7 +45,7 @@ Uygulama "olduğu gibi" sunulur. Kesintisiz ve hatasız çalışacağını garan
 
 ## 8. Hesabın sonlandırılması
 
-Hesabınızı istediğiniz zaman Profil → Hesabı sil yoluyla silebilirsiniz. Bu koşulları ihlal eden hesapları uyarıyla veya ağır durumlarda doğrudan askıya alabilir veya kapatabiliriz.
+Hesabınızı istediğiniz zaman Profil → Ayarlar → Hesabımı sil yoluyla silebilirsiniz. Bu koşulları ihlal eden hesapları uyarıyla veya ağır durumlarda doğrudan askıya alabilir veya kapatabiliriz; madde 3'teki içerik kurallarını çiğneyen hesaplar kaldırılır.
 
 ## 9. Değişiklikler
 

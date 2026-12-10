@@ -1,6 +1,6 @@
 # Terms of Use
 
-Last updated: 8 December 2026
+Last updated: 10 December 2026
 
 These terms govern the use of the German exam preparation app (the "App") provided by İlayda Dim ("we"). By creating an account you accept these terms.
 
@@ -21,7 +21,11 @@ The App offers exercises, sample answers, audio content and a teacher–student 
 
 - Texts you write and content teachers create belong to their authors. You give us the limited permission needed to store this content in the App and show it to you and the relevant people in your class.
 - Teachers are responsible for the accuracy of their content and for not infringing others' rights.
-- You may not share unlawful, insulting, infringing or harmful content. We may remove such content.
+- You may not share unlawful, insulting, infringing or harmful content.
+- **We have zero tolerance for objectionable content and abusive users.** Sexual, violent, hateful, harassing, insulting, misleading or spam content and such behaviour have no place in the App.
+- Students can report content created by teachers with the flag icon on the content screen, and block a teacher from the My class screen. A blocked teacher's content and homework are no longer shown to the student; the block can be removed in Settings. Teachers can remove a student from their class.
+- **We review reports within 24 hours.** We remove content that we find to break these terms.
+- **We remove the accounts of users who break these rules.**
 
 ## 4. Prohibited use
 
@@ -41,7 +45,7 @@ The App is provided "as is". We do not guarantee that it will work without inter
 
 ## 8. Ending your account
 
-You can delete your account at any time via Profile → Delete account. We may suspend or close accounts that break these terms, after a warning or, in serious cases, directly.
+You can delete your account at any time via Profile → Settings → Delete my account. We may suspend or close accounts that break these terms, after a warning or, in serious cases, directly; accounts that break the content rules in section 3 are removed.
 
 ## 9. Changes
 
